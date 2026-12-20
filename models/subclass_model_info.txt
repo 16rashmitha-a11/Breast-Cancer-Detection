@@ -1,0 +1,21 @@
+DENSENET121 8-CLASS BREAST CANCER SUBCLASS MODEL
+============================================================
+
+Total images: 7909
+Training images: 5536
+Validation images: 1186
+Testing images: 1187
+
+Classes:
+0: adenosis
+1: ductal_carcinoma
+2: fibroadenoma
+3: lobular_carcinoma
+4: mucinous_carcinoma
+5: papillary_carcinoma
+6: phyllodes_tumor
+7: tubular_adenoma
+
+Test Loss: 0.737756
+Test Accuracy: 0.720303
+Test Accuracy Percentage: 72.03%

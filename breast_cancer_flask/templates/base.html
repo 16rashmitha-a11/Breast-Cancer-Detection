@@ -51,25 +51,19 @@
                 {% if session.get("role") == "admin" %}
 
                     <a href="{{ url_for('admin_dashboard') }}"
-                       class="nav-link">
-
-                        <span class="nav-number">01</span>
+                       class="nav-link">                        
                         <span>Dashboard</span>
 
                     </a>
 
                     <a href="{{ url_for('admin_patients') }}"
                        class="nav-link">
-
-                        <span class="nav-number">02</span>
                         <span>Patients</span>
 
                     </a>
 
                     <a href="{{ url_for('admin_predictions') }}"
                        class="nav-link">
-
-                        <span class="nav-number">03</span>
                         <span>Predictions</span>
 
                     </a>
@@ -78,24 +72,18 @@
 
                     <a href="{{ url_for('patient_dashboard') }}"
                        class="nav-link">
-
-                        <span class="nav-number">01</span>
                         <span>Dashboard</span>
 
                     </a>
 
                     <a href="{{ url_for('prediction') }}"
                        class="nav-link">
-
-                        <span class="nav-number">02</span>
-                        <span>New Prediction</span>
+                        <span>Prediction</span>
 
                     </a>
 
                     <a href="{{ url_for('history') }}"
                        class="nav-link">
-
-                        <span class="nav-number">03</span>
                         <span>Prediction History</span>
 
                     </a>
@@ -117,8 +105,6 @@
 
                 <a href="{{ url_for('cancer_information') }}"
                    class="nav-link">
-
-                    <span class="nav-number">04</span>
                     <span>Cancer Information</span>
 
                 </a>
@@ -140,8 +126,6 @@
 
                 <a href="{{ url_for('profile') }}"
                    class="nav-link">
-
-                    <span class="nav-number">05</span>
                     <span>Profile</span>
 
                 </a>

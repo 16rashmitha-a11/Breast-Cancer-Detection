@@ -616,3 +616,45 @@ def count_predictions():
     connection.close()
 
     return count
+
+
+# ============================================================
+# COUNT MALIGNANT PREDICTIONS
+# ============================================================
+
+def count_malignant_predictions():
+
+    connection = get_db()
+
+    count = connection.execute(
+        """
+        SELECT COUNT(*)
+        FROM predictions
+        WHERE LOWER(binary_prediction) = 'malignant'
+        """
+    ).fetchone()[0]
+
+    connection.close()
+
+    return count
+
+
+# ============================================================
+# COUNT BENIGN PREDICTIONS
+# ============================================================
+
+def count_benign_predictions():
+
+    connection = get_db()
+
+    count = connection.execute(
+        """
+        SELECT COUNT(*)
+        FROM predictions
+        WHERE LOWER(binary_prediction) = 'benign'
+        """
+    ).fetchone()[0]
+
+    connection.close()
+
+    return count

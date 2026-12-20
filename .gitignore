@@ -1,19 +1,41 @@
-.venv/
-venv/
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
 
-*.keras
-*.h5
+# Virtual environments
+.venv/
+venv/
+env/
 
-weights/
-models/
+# IDE files
+.vscode/
+.idea/
 
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter
 .ipynb_checkpoints/
 
-app/
-archive/
+# Ignore unused model files
+efficientnet_final.keras
+xception_final.keras
+*.h5
+
+# Ignore generated files
+*.log
+.pytest_cache/
+.DS_Store
+Thumbs.db
 
 # Application generated files
 breast_cancer_flask/reports/
-breast_cancer_flask/uploads/breast_cancer_flask/breast_cancer.db
+breast_cancer_flask/uploads/
+breast_cancer_flask/breast_cancer.db
+
+# Excluded folders
+app/
+archive/

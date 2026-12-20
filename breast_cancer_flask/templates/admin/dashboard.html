@@ -38,42 +38,72 @@ Admin Dashboard
         </div>
 
 
-        <div class="stats-grid admin-stats">
+        <div class="stats-grid">
 
-            <div class="stat-card">
-
-                <div class="stat-label">
-                    Total Patients
-                </div>
-
-                <div class="stat-value">
-                    {{ patient_count|default(0) }}
-                </div>
-
-                <div class="stat-description">
-                    Registered patient accounts
-                </div>
-
-            </div>
-
-
-            <div class="stat-card">
-
-                <div class="stat-label">
-                    Total Predictions
-                </div>
-
-                <div class="stat-value">
-                    {{ prediction_count|default(0) }}
-                </div>
-
-                <div class="stat-description">
-                    Completed AI analyses
-                </div>
-
-            </div>
-
+    <!-- TOTAL PATIENTS -->
+    <div class="stat-card">
+        <div class="stat-label">
+            TOTAL PATIENTS
         </div>
+
+        <div class="stat-value">
+            {{ patient_count }}
+        </div>
+
+        <div class="stat-description">
+            Registered patient accounts
+        </div>
+    </div>
+
+
+    <!-- TOTAL PREDICTIONS -->
+    <div class="stat-card">
+        <div class="stat-label">
+            TOTAL PREDICTIONS
+        </div>
+
+        <div class="stat-value">
+            {{ prediction_count }}
+        </div>
+
+        <div class="stat-description">
+            Completed AI analyses
+        </div>
+    </div>
+
+
+    <!-- MALIGNANT RESULTS -->
+    <div class="stat-card">
+        <div class="stat-label">
+            MALIGNANT RESULTS
+        </div>
+
+        <div class="stat-value">
+            {{ malignant_count }}
+        </div>
+
+        <div class="stat-description">
+            Classified as malignant
+        </div>
+    </div>
+
+
+    <!-- BENIGN RESULTS -->
+    <div class="stat-card">
+        <div class="stat-label">
+            BENIGN RESULTS
+        </div>
+
+        <div class="stat-value">
+            {{ benign_count }}
+        </div>
+
+        <div class="stat-description">
+            Classified as benign
+        </div>
+    </div>
+
+</div>
 
     </section>
 

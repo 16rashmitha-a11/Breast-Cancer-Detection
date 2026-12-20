@@ -38,7 +38,10 @@ from models import (
     get_all_predictions,
     count_patients,
     count_predictions,
+    count_malignant_predictions,
+    count_benign_predictions,
     update_profile
+    
 )
 
 from ml_service import predict_image
@@ -1849,6 +1852,8 @@ def admin_dashboard():
         "admin/dashboard.html",
         patient_count=total_patients,
         prediction_count=total_predictions,
+        malignant_count=count_malignant_predictions(),
+        benign_count=count_benign_predictions(),
         total_patients=total_patients,
         total_predictions=total_predictions,
         total_benign=total_benign,

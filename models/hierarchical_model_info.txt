@@ -1,0 +1,19 @@
+HIERARCHICAL BREAST CANCER CLASSIFICATION
+
+Benign classes:
+adenosis
+fibroadenoma
+phyllodes_tumor
+tubular_adenoma
+
+Malignant classes:
+ductal_carcinoma
+lobular_carcinoma
+mucinous_carcinoma
+papillary_carcinoma
+
+Benign model:
+C:\Users\16ras\OneDrive\Documents\Desktop\BreastCancerProject\models\densenet121_benign_subclass_finetuned_best.keras
+
+Malignant model:
+C:\Users\16ras\OneDrive\Documents\Desktop\BreastCancerProject\models\densenet121_malignant_subclass_finetuned_best.keras
