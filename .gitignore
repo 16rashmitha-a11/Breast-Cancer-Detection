@@ -1,4 +1,3 @@
-
 # Python cache
 __pycache__/
 *.pyc
@@ -9,23 +8,23 @@ __pycache__/
 venv/
 env/
 
-# IDE files
+# IDE
 .vscode/
 .idea/
 
-# Environment variables and secrets
+# Environment variables
 .env
 .env.*
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Ignore unused model files
+# Unused models
 efficientnet_final.keras
 xception_final.keras
 *.h5
 
-# Ignore generated files
+# Generated files
 *.log
 .pytest_cache/
 .DS_Store
